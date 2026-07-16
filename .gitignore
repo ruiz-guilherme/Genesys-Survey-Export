@@ -1,0 +1,23 @@
+# Credenciais e arquivos sensíveis
+Config.ps1
+secret.txt
+*.key
+*.pem
+
+# Logs
+Logs/
+*.log
+
+# Dados exportados
+Output/
+*.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
